@@ -1,0 +1,59 @@
+:root {
+    --bs-green: #31d639;
+    --bs-blue: #0088ff;
+    --bs-red: #ff4136;
+    --bs-yellow: #ffcb05;
+}
+
+body {
+    margin: 0; background: #000; color: #fff;
+    font-family: 'Arial Black', sans-serif; overflow: hidden;
+}
+
+.screen {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    background: radial-gradient(circle, #2e1065, #0f172a);
+    transition: 0.4s ease-out; z-index: 10;
+}
+
+.hidden { transform: translateY(100%); opacity: 0; pointer-events: none; }
+
+.top-bar { display: flex; justify-content: space-between; padding: 20px; }
+
+.user-card {
+    background: rgba(255,255,255,0.1); border: 2px solid #fff;
+    border-radius: 40px; padding: 5px 20px; display: flex; align-items: center; gap: 10px;
+}
+
+.mmr-badge {
+    background: #111; border: 3px solid var(--bs-yellow);
+    border-radius: 15px; padding: 5px 20px; color: var(--bs-yellow); font-size: 1.5rem;
+}
+
+.hero-preview { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+
+.level-tag { background: var(--bs-blue); padding: 5px 15px; border-radius: 10px; margin-top: 10px; }
+
+.bottom-controls { display: flex; justify-content: space-between; align-items: flex-end; padding: 40px; }
+
+.btn-start {
+    background: var(--bs-green); border: none; border-bottom: 8px solid #1a8a20;
+    border-radius: 20px; width: 220px; height: 80px; color: #fff; font-size: 2rem;
+    font-family: inherit; cursor: pointer;
+}
+
+.btn-side {
+    width: 120px; height: 60px; background: var(--bs-blue); border: none;
+    border-bottom: 5px solid #0056b3; border-radius: 15px; color: #fff; font-family: inherit;
+}
+
+.map-box {
+    background: rgba(0,0,0,0.5); border: 2px solid #fff; border-radius: 10px;
+    padding: 10px; text-align: center; margin-bottom: 10px; cursor: pointer;
+}
+
+.game-ui { position: absolute; top: 20px; width: 100%; display: flex; justify-content: center; gap: 40px; pointer-events: none; }
+.score-num { font-size: 3.5rem; text-shadow: 3px 3px 0 #000; }
+.red { color: var(--bs-red); } .blue { color: var(--bs-blue); }
+
+.overlay { background: rgba(0,0,0,0.9); justify-content: center; align-items: center; text-align: center; }

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Hockey Stars | Safitov Edition</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="screen-menu" class="screen">
+        <div class="top-bar">
+            <div class="user-card">
+                <div class="avatar" id="current-avatar">🦊</div>
+                <input type="text" id="player-nick" value="PLAYER" maxlength="12">
+            </div>
+            <div class="mmr-badge">🏆 <span id="mmr-val">0</span></div>
+        </div>
+
+        <div class="hero-preview">
+            <canvas id="menu-canvas" width="300" height="300"></canvas>
+            <div class="level-tag">LEVEL 10</div>
+        </div>
+
+        <div class="bottom-controls">
+            <button class="btn-side" onclick="ui.changeHero()">ПЕРСОНАЖ</button>
+            <div class="play-zone">
+                <div class="map-box" onclick="ui.changeMap()">
+                    <span id="map-name">КЛАССИКА</span>
+                </div>
+                <button class="btn-start" onclick="ui.startMatch()">В БОЙ!</button>
+            </div>
+            <button class="btn-side" style="background:#a855f7">МАГАЗИН</button>
+        </div>
+    </div>
+
+    <div id="screen-game" class="screen hidden">
+        <div class="game-ui">
+            <div id="score-bot" class="score-num blue">0</div>
+            <div class="vs-text">VS</div>
+            <div id="score-player" class="score-num red">0</div>
+        </div>
+        <canvas id="game-canvas"></canvas>
+    </div>
+
+    <div id="screen-res" class="screen hidden overlay">
+        <h1 id="res-title">ПОБЕДА</h1>
+        <div id="res-diff">+462 MMR</div>
+        <button class="btn-start" onclick="location.reload()">В МЕНЮ</button>
+    </div>
+
+    <script src="js/ui.js"></script>
+    <script src="js/engine.js"></script>
+</body>
+</html>
